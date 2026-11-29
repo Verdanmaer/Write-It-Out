@@ -7,7 +7,10 @@ Write freely, without worrying about editing, correcting or revisiting what you'
 
 ## Screenshots
 
-<!-- Add application screenshots here -->
+<div align="center">
+  <img src="assets/screenshot_1.jpg" width="48%" alt="Screenshot_1">
+  <img src="assets/screenshot_2.jpg" width="48%" alt="Screenshot_2">
+</div>
 
 ## Features
 
