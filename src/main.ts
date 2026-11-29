@@ -200,6 +200,7 @@ const createWindow = () => {
     webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'),
     },
+    icon: path.join(app.getAppPath(), 'assets', 'write-it-out-icon.ico'),
   });
 
   // and load the index.html of the app.
