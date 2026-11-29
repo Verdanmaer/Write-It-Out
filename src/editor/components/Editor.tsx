@@ -196,9 +196,6 @@ export const Editor = forwardRef<HTMLTextAreaElement, EditorProps>(function Edit
           onClick={handleCursorChange}
           onKeyUp={handleCursorChange}
           onKeyDown={handleKeyDown}
-          onMouseDown={(event) => {
-            event.preventDefault();
-          }}
           onScroll={handleScroll}
           placeholder="Your thoughts start here..."
           spellCheck={false}
