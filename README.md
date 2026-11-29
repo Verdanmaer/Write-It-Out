@@ -1,9 +1,9 @@
+
 # Write It Out
 
 A distraction-free writing app where text disappears as you type.
 
-Write freely, without worrying about editing, correcting or revisiting
-what you've already written.
+Write freely, without worrying about editing, correcting or revisiting what you've already written.
 
 ## Screenshots
 
@@ -23,7 +23,7 @@ what you've already written.
 
 ## Installation
 
-Download the latest release for Windows from the Releases page.
+Download the latest release for Windows from the [Releases](https://github.com/Verdanmaer/Write-It-Out/releases) page.
 
 ## Development
 
@@ -34,14 +34,32 @@ Download the latest release for Windows from the Releases page.
 
 ### Setup
 
+Clone the repository:
+
+```bash
 git clone https://github.com/Verdanmaer/Write-It-Out.git
 cd Write-It-Out
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the application in development mode:
+
+```bash
 npm start
+```
 
 ## Testing
 
+Run the test suite:
+
+```bash
 npm run test:run
+```
 
 ## Tech Stack
 
